@@ -1,0 +1,17 @@
+[
+  {"query":"How do staff apply for annual leave?","expected_source":"employee_handbook.txt","expected_page":1},
+  {"query":"Who reviews vacation requests?","expected_source":"employee_handbook.txt","expected_page":1},
+  {"query":"How should sick leave be reported?","expected_source":"employee_handbook.txt","expected_page":1},
+  {"query":"What is the company code of conduct?","expected_source":"employee_handbook.txt","expected_page":1},
+  {"query":"How do I protect my account password?","expected_source":"it_security_manual.txt","expected_page":1},
+  {"query":"Where should suspicious emails be reported?","expected_source":"it_security_manual.txt","expected_page":1},
+  {"query":"Can I put API keys in source control?","expected_source":"it_security_manual.txt","expected_page":1},
+  {"query":"When should security updates be installed?","expected_source":"it_security_manual.txt","expected_page":1},
+  {"query":"Can I work from home?","expected_source":"remote_work_policy.txt","expected_page":1},
+  {"query":"Should I use VPN outside the office?","expected_source":"remote_work_policy.txt","expected_page":1},
+  {"query":"When should remote employees be reachable?","expected_source":"remote_work_policy.txt","expected_page":1},
+  {"query":"How soon must I submit expense receipts?","expected_source":"travel_expense_policy.txt","expected_page":1},
+  {"query":"Who approves business travel?","expected_source":"travel_expense_policy.txt","expected_page":1},
+  {"query":"What should I do if a receipt is missing?","expected_source":"travel_expense_policy.txt","expected_page":1},
+  {"query":"Where are first aid kits located?","expected_source":"health_safety_manual.txt","expected_page":1}
+]

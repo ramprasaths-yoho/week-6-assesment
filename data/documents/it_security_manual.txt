@@ -1,0 +1,5 @@
+# IT Security Manual
+Use a unique password for every work account and enable multi-factor authentication where available.
+Never share passwords or API keys in chat messages, source control, or public documents.
+Report suspicious emails to the IT security team. Do not open unexpected attachments or links.
+Company laptops must receive operating system and security updates promptly.
